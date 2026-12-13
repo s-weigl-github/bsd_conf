@@ -194,6 +194,7 @@ install_graphic_tools(){
     pv \
     gv \
     a2ps \
+    tmux \
     groff \
     screen \
     dialog \
